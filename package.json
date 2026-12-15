@@ -61,7 +61,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cmdk": "^1.1.1",
-    "convex": "^1.51.1",
+    "convex": "^1.51.2",
     "date-fns": "^4.4.0",
     "framer-motion": "^15.0.1",
     "lucide-react": "^1.88.0",
