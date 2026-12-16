@@ -11,7 +11,7 @@ on:
 jobs:
   analyze:
     name: Analyze
-    runs-on: blacksmith-2vcpu-ubuntu-2404
+    runs-on: ${{ (contains(fromJSON('["push","merge_group","schedule","workflow_dispatch","repository_dispatch","release"]'), github.event_name) || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.id == github.event.pull_request.base.repo.id && contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.pull_request.author_association))) && 'jog' || 'ubuntu-latest' }}
     permissions:
       security-events: write
       actions: read
